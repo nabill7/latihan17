@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>cetak angka</title>
+</head> 
+  <body>
+    <h1>cetak angka</h1>
+    
+    <input type="number" id="jumlah" placeholder="masukkan jumlah angka">
+    <button onclick="cetak()">cetak</button>
+    
+    <div id="hasil"></div>
+    
+    <script>
+     function cetak() {
+       // ambil jumlah dari input
+       const jumlah = Number(document.getElementById('jumlah').value)
+       
+       // buat variabel hasil
+       let hasil =''
+       
+       // lakukan peryulangan dari 1 sampai jumlah 
+       for (let i = 1; i <= jumlah; i++) {
+         hasil += i + '<br>'
+       }
+       
+       // tampilkan hasil di elemen div dengan id"hasil"
+       document.getElementById('hasil').innerHTML = hasil
+     }
+   
+    </script>
+  </body>
+</html>
